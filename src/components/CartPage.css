@@ -13,8 +13,8 @@
 
 .back-button {
   background: white;
-  border: 2px solid #667eea;
-  color: #667eea;
+  border: 2px solid #2563eb;
+  color: #2563eb;
   padding: 0.75rem 1.5rem;
   border-radius: 8px;
   font-size: 1rem;
@@ -27,7 +27,7 @@
 }
 
 .back-button:hover {
-  background: #667eea;
+  background: #2563eb;
   color: white;
 }
 

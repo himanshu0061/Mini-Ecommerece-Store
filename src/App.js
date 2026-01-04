@@ -15,18 +15,22 @@ function App() {
 
   // Fetch products from API
   useEffect(() => {
-    fetch('https://dummyjson.com/products?limit=20')
+    fetch('https://fakestoreapi.com/products')
       .then(res => res.json())
       .then(data => {
-        const formattedProducts = data.products.map(product => ({
-          id: product.id,
-          name: product.title,
-          price: product.price,
-          category: product.category,
-          stock: product.stock,
-          image: product.thumbnail,
-          inStock: product.stock > 0
-        }));
+        const formattedProducts = data.map(product => {
+          // Generate random stock between 0-50
+          const randomStock = Math.floor(Math.random() * 51);
+          return {
+            id: product.id,
+            name: product.title,
+            price: product.price,
+            category: product.category,
+            stock: randomStock,
+            image: product.image,
+            inStock: randomStock > 0
+          };
+        });
         setProducts(formattedProducts);
         setLoading(false);
       })
@@ -197,7 +201,7 @@ const AppContent = ({
     <>
       <header className="app-header">
         <h1 onClick={() => navigate('/')} style={{ cursor: 'pointer' }}>
-          Videshi Store
+          E Commerce Store
         </h1>
         <button 
           className="cart-badge"

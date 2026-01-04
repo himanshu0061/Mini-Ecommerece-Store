@@ -81,7 +81,7 @@
 
 .cart-item-price {
   font-size: 0.95rem;
-  color: #667eea;
+  color: #2563eb;
   font-weight: 700;
 }
 
@@ -130,7 +130,7 @@
 
 .quantity-input:focus {
   outline: none;
-  border-color: #667eea;
+  border-color: #2563eb;
 }
 
 /* Remove spinner from number input */
@@ -199,7 +199,7 @@
 }
 
 .cart-summary-row strong {
-  color: #667eea;
+  color: #2563eb;
 }
 
 .empty-cart {

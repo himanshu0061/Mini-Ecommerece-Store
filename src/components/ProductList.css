@@ -101,11 +101,11 @@
 .product-price {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #667eea;
+  color: #2563eb;
 }
 
 .add-to-cart-btn {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
   color: white;
   border: none;
   padding: 0.5rem 1rem;
